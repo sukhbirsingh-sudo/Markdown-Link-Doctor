@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markdown-link-doctor"
+version = "0.1.0"
+description = "A simple Markdown broken-link checker"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name"}
+]
+keywords = ["markdown", "link-checker", "documentation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+markdown-link-doctor = "markdown_link_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
